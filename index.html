@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trading Bot Control Panel</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+            <h1>⚡ Trading Bot Control Panel</h1>
+            <div id="statusBox">Status: DISCONNECTED</div>
+        </header>
+
+        <!-- CONTROL PANEL -->
+        <section class="panel">
+
+            <div class="card">
+
+                <h2>Control</h2>
+
+                <button id="startBtn">Start Bot</button>
+                <button id="stopBtn">Stop Bot</button>
+
+                <hr>
+
+                <button id="closeProfitBtn">Close Profitable</button>
+                <button id="closeLossBtn">Close Losing</button>
+
+            </div>
+
+            <!-- CONFIG PANEL -->
+            <div class="card">
+
+                <h2>Settings</h2>
+
+                <label>Lot Size</label>
+                <input id="lotSize" type="number" step="0.01">
+
+                <label>Profit Target ($)</label>
+                <input id="profitTarget" type="number" step="0.1">
+
+                <label>Loss Limit ($)</label>
+                <input id="lossLimit" type="number" step="0.1">
+
+                <label>Burst Strong Count</label>
+                <input id="burstStrong" type="number">
+
+                <label>Burst Weak Count</label>
+                <input id="burstWeak" type="number">
+
+                <button id="saveConfigBtn">Save Config</button>
+
+            </div>
+
+            <!-- DASHBOARD -->
+            <div class="card">
+
+                <h2>Live Data</h2>
+
+                <div id="profitBox">Profit: 0</div>
+                <div id="positionsBox">Positions: 0</div>
+                <div id="stateBox">State: IDLE</div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="api.js"></script>
+    <script src="ws.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

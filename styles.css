@@ -1,0 +1,124 @@
+/* frontend/styles.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f1115;
+    color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #1a1d24;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+#statusBox {
+    font-size: 14px;
+    padding: 6px 12px;
+    background-color: #333;
+    border-radius: 6px;
+}
+
+/* PANEL LAYOUT */
+.panel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background-color: #1a1d24;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #2b6fff;
+    color: white;
+}
+
+button:hover {
+    background-color: #1f5ae0;
+}
+
+/* SPECIAL BUTTONS */
+#stopBtn {
+    background-color: #ff3b3b;
+}
+
+#stopBtn:hover {
+    background-color: #d92c2c;
+}
+
+#closeProfitBtn {
+    background-color: #00c853;
+}
+
+#closeLossBtn {
+    background-color: #ff9100;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #2b2f3a;
+    color: white;
+    box-sizing: border-box;
+}
+
+/* LIVE DATA */
+#profitBox,
+#positionsBox,
+#stateBox {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #2b2f3a;
+    border-radius: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .panel {
+        grid-template-columns: 1fr;
+    }
+}
